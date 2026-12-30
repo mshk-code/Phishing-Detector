@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scam Shield: URL check</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Check a link before you open it</h1>
+    <form id="form">
+      <input id="url" aria-label="Web address" placeholder="Paste a web address" autocomplete="off" spellcheck="false" required>
+      <button>Check link</button>
+    </form>
+    <p id="error" role="alert"></p>
+
+    <section id="result" hidden aria-live="polite">
+      <p id="anatomy"></p>
+      <p class="hint">The highlighted part is the domain you would really be visiting.</p>
+      <h2><span id="verdict"></span> <span id="score"></span></h2>
+      <meter id="meter" min="0" max="100" low="30" high="60" optimum="0"></meter>
+      <ul id="reasons"></ul>
+      <p id="ml" class="hint"></p>
+    </section>
+
+    <h2>Recent checks</h2>
+    <ul id="history"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
